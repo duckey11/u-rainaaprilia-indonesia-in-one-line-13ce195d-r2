@@ -1,7 +1,7 @@
 # makefun anchor aa59de5b188db44ed55286390104ac6a84338e11 round 34585291
 import os
 
-ENTRY = "In Indonesia's Raja Ampat, float face-down in clear water as coral gardens and clownfish drift beneath you, then surface to a sunset that makes the flight feel worth every mile."
+ENTRY = "In Indonesia's Raja Ampat, float face-down in turquoise water as coral gardens and clownfish drift beneath you, then surface to a sunset that makes the flight feel worth every mile."
 
 
 def main():
